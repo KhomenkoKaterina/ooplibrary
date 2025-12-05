@@ -1,0 +1,21 @@
+1
+kate
+123
+4
+Test E-Book
+Test E-Author
+Sci-Fi
+2024
+200
+123-4567890124
+An e-book for testing.
+PDF
+5.5
+http://example.com/ebook
+2
+6
+1
+7
+1
+New Title
+8
